@@ -1,4 +1,4 @@
-# 🥤 Vending Machine Sederhana (Bahasa C)
+#  Vending Machine Sederhana (Bahasa C)
 
 Program simulasi **Vending Machine (Mesin Penjual Otomatis)** berbasis konsol (*Command Line Interface*) yang ditulis menggunakan bahasa pemrograman **C**. Program ini mensimulasikan alur transaksi nyata mulai dari pemilihan menu, perhitungan total belanja, validasi pembayaran, hingga pencetakan struk otomatis.
 
